@@ -16,7 +16,9 @@ The NIM Account ConfigMap (`odh-nim-account-cm`) exceeds Kubernetes' 1MB etcd li
 
 Use this workaround until upgrading to a fixed version.
 
-**Jira:** [NVPE-416](https://issues.redhat.com/browse/NVPE-416)
+**Jira:**
+- Bug: [NVPE-416](https://issues.redhat.com/browse/NVPE-416)
+- Workaround: [NVPE-420](https://issues.redhat.com/browse/NVPE-420)
 
 ## Solution
 
